@@ -31,3 +31,15 @@ From DTI412, I expect to become more confident using Git and GitHub for version 
 - **Technical skills I want to improve:** Coding and data analysis
 - **Technologies I want to learn:** New programming languages
 - **Dream Job Position:** Network Administrator
+
+# Semester Goals
+
+- Learn Django
+- Learn REST API Development
+- Learn Cloud Deployment
+
+# Portfolio Projects
+
+1. Student Management System
+2. Internship Management System
+3. Inventory Management System
